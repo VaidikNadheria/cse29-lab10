@@ -6,7 +6,7 @@
 
 ## bored
 
-[Link](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[Link](https://youtube.com)
 
 ![Image](https://i.ytimg.com/vi/Wb8Tq_HD4E8/maxresdefault.jpg)
 
